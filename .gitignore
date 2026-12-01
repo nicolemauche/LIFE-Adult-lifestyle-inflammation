@@ -1,0 +1,20 @@
+# LIFE source data
+PV0906_datajoin_adult*.xlsx
+PV0906_D00120_NODUP_final.csv
+20260812_PV906_T01408.csv
+
+# Generated analysis data and results
+final_analysis_variables_R.csv
+01_final_analysis_variables_R.xlsx
+02_Table1_final_R.xlsx
+03_primary_staged_regressions_R.xlsx
+04_CESD_and_sensitivities_R.xlsx
+05_inflammatory_mediation_R.xlsx
+06_PSQI_exploratory_R.xlsx
+07_final_sensitivity_models_R.xlsx
+08_manuscript_addendum_R.xlsx
+09_sleep_item_sensitivity_R.xlsx
+
+# R session files
+.Rhistory
+.RData
